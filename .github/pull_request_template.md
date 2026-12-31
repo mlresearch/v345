@@ -1,6 +1,6 @@
 ## PMLR Proceedings Initial Submission
 
-> **Note**: GitHub Actions runs `pmlint` (BibTeX/PDF intake) on initial submission pull requests. Wait for that check to be green, or run `pmlint --check` locally first. The separate `pmlint-posts` check only runs if `_posts/` files change and does not apply to this initial submission.
+> **Note**: GitHub Actions runs `pmlint` (BibTeX/PDF intake) on initial submission pull requests. Wait for that check to be green, or run `pmlint --check` locally first (install: see [FAQ — How do I check my submission with pmlint?](https://proceedings.mlr.press/faq.html)). The separate `pmlint-posts` check only runs if `_posts/` files change and does not apply to this initial submission.
 
 ### Conference Information
 - **Conference Name**: 
@@ -28,6 +28,7 @@ Please confirm that you have completed the following requirements by checking al
 - [ ] All paper files are correctly formatted:
   - [ ] PDF filenames match their BibTeX identifiers
   - [ ] Supplementary files use the `-supp` suffix
+  - [ ] No paper or supplementary file is larger than 20MB
   - [ ] All PDFs open correctly and are not corrupted
   - [ ] If needed Software and video links are provided as fields in the BibTeX entries (don't provide software or video as files)
 
@@ -36,12 +37,13 @@ Please confirm that you have completed the following requirements by checking al
   - [ ] Validating the BibTeX file syntax
   - [ ] Ensuring all required metadata is present and correctly formatted
   - [ ] Confirming all paper identifiers are unique and follow the naming convention
-  - [ ] `pmlint --check` passes locally, or wait for the GitHub Actions pmlint check to be green
+  - [ ] `pmlint --check` passes locally ([install / how-to](https://proceedings.mlr.press/faq.html)), or wait for the GitHub Actions pmlint check to be green
 
 - [ ] Permission forms:
-  - [ ] Collected from all authors
+  - [ ] One signed form collected for each paper
   - [ ] Named according to paper ID with `Permission` suffix
-  - [ ] Will be provided separately to the editor.
+  - [ ] Uploaded as `vXXXpermissions.zip`, where XXX is the volume number, using the private link from the series editors (please do not post the link here)
+  - [ ] Not included in this pull request or our fork, which are public
 
 ### Additional Comments
 <!-- please place any additional information for the PMLR Series Editors here -->
